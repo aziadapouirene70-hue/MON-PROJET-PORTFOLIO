@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AZIADAPOU Ayité Iréné</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>AZIADAPOU Ayité Iréné</h1>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="accueil" class="accueil">
+    <h2>Bienvenue sur mon portfolio</h2>
+    <p>Je suis étudiant(e) passionné(e) par le numérique et le développement web.</p>
+    <a href="#projets" class="bouton">Voir mes projets</a>
+</section>
+
+<section id="apropos">
+    <h2>À propos de moi</h2>
+    <p>
+        Je suis une personne motivée, curieuse et intéressée par les technologies
+        numériques. J'aime apprendre de nouvelles compétences et réaliser des projets
+        dans le domaine du développement web.
+    </p>
+</section>
+
+<section id="competences">
+    <h2>Mes compétences</h2>
+
+    <div class="cartes">
+        <div class="carte">
+            <h3>HTML</h3>
+            <p>Création et organisation de pages web.</p>
+        </div>
+
+        <div class="carte">
+            <h3>CSS</h3>
+            <p>Mise en forme, couleurs, animations et responsive design.</p>
+        </div>
+
+        <div class="carte">
+            <h3>JavaScript</h3>
+            <p>Ajout d'interactivité et de fonctionnalités aux pages web.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projets">
+    <h2>Mes projets</h2>
+
+    <div class="cartes">
+        <div class="carte">
+            <h3>Projet 1</h3>
+            <p>Création d'un site web personnel.</p>
+        </div>
+
+        <div class="carte">
+            <h3>Projet 2</h3>
+            <p>Création d'une page web interactive avec JavaScript.</p>
+        </div>
+
+        <div class="carte">
+            <h3>Projet 3</h3>
+            <p>Réalisation d'un formulaire de contact.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <form id="contactForm">
+        <input type="text" id="nom" placeholder="Votre nom" required>
+        <input type="email" id="email" placeholder="Votre adresse e-mail" required>
+        <textarea id="message" placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+
+    <p id="confirmation"></p>
+</section>
+
+<footer>
+    <p>  Mon Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
