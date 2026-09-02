@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de AZIADAPOU Ayité Iréné - Étudiant passionné par le développement web et les technologies numériques. Découvrez mes projets, compétences et contactez-moi.">
+    <meta name="author" content="AZIADAPOU Ayité Iréné">
+    <title>AZIADAPOU Ayité Iréné | Développeur Web Junior</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS Custom -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Arrière-plan décoratif avec effets de halo lumineux -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- En-tête / Barre de Navigation -->
+    <header id="header">
+        <nav class="navbar">
+            <a href="#accueil" class="logo">
+                <span class="logo-badge">I E</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                <li><a href="#apropos" class="nav-link">À propos</a></li>
+                <li><a href="#competences" class="nav-link">Compétences</a></li>
+                <li><a href="#projets" class="nav-link">Projets</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary btn-sm nav-cta">Me contacter</a>
+                <!-- Bouton Menu Mobile (Hamburger) -->
+                <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section Accueil (Hero Section) -->
+        <section id="accueil" class="hero-section">
+            <div class="container hero-container">
+                
+                <!-- Colonne Gauche : Texte & Présentation -->
+                <div class="hero-content">
+                    <div class="badge-status">
+                        <span class="status-pulse"></span>
+                        <span>Disponible pour de nouvelles opportunités</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Bonjour, je suis <br>
+                        <span class="gradient-text">AZIADAPOU Ayité Iréné</span>
+                    </h1>
+
+                    <h2 class="hero-subtitle">
+                        Développeur Web  & Passionné par le Numérique
+                    </h2>
+
+                    <p class="hero-description">
+                        Je conçois des interfaces web modernes, élégantes, fluides et responsives. Toujours curieux et motivé pour transformer des idées en solutions concrètes.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projets" class="btn btn-primary">
+                            <span>Voir mes projets</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fa-regular fa-envelope"></i>
+                            <span>Discuter d'un projet</span>
+                        </a>
+                    </div>
+
+                    <!-- Liens sociaux rapides -->
+                    <div class="hero-socials">
+                        <span class="socials-label">Suivez-moi :</span>
+                        <div class="social-icons">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:contact@exemple.com" class="social-link" title="Email">
+                                <i class="fa-solid fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne Droite : CADRE PHOTO DÉDIÉ -->
+                <div class="hero-image-wrapper">
+                    <div class="photo-card-container">
+                        <!-- Halo lumineux d'arrière-plan -->
+                        <div class="photo-backdrop-glow"></div>
+
+                        <!-- CADRE PRINCIPAL POUR VOTRE PHOTO -->
+                        <!-- NOTE POUR L'UTILISATEUR :
+                             Pour changer la photo, placez votre photo dans ce dossier (ex: 'photo.jpg')
+                             et remplacez le src="images/photo.jpg" ou le lien ci-dessous : -->
+                        <div class="photo-frame">
+                            <img src="irene.png"  
+                                 class="profile-photo"
+                                 id="userPhoto">
+                            
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <span class="photo-name">AZIADAPOU A. Iréné</span>
+                                    <span class="photo-role">Web Developer</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Badge flottant 1 : Expérience / Rigueur -->
+                        <div class="floating-badge badge-top-right">
+                            <div class="badge-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <div class="badge-text">
+                                <span class="badge-title">Code Propre</span>
+                                <span class="badge-desc">Standards modernes</span>
+                            </div>
+                        </div>
+
+                        <!-- Badge flottant 2 : Passion & Créativité -->
+                        <div class="floating-badge badge-bottom-left">
+                            <div class="badge-icon icon-emerald">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </div>
+                            <div class="badge-text">
+                                <span class="badge-title">Design UI/UX</span>
+                                <span class="badge-desc">100% Responsive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section À Propos -->
+        <section id="apropos" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Qui suis-je ?</span>
+                    <h2 class="section-title">À propos de moi</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card main-about">
+                        <div class="about-icon-header">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <h3>Développeur passionné & rigoureux</h3>
+                        <p>
+                            Je suis une personne motivée, curieuse et profondément intéressée par les technologies numériques. Mon objectif est de concevoir des expériences web de haute qualité, accessibles et intuitives.
+                        </p>
+                        <p>
+                            J'aime apprendre continuellement, explorer de nouveaux outils et relever des défis techniques. Ma formation me permet de maîtriser les fondamentaux du développement web tout en appliquant les bonnes pratiques de conception.
+                        </p>
+                    </div>
+
+                    <!-- Cartes statistiques / atouts -->
+                    <div class="about-highlights">
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <h4>Développement Web</h4>
+                            <p>Création de pages dynamiques et interactives avec HTML, CSS et JS.</p>
+                        </div>
+
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                            </div>
+                            <h4>Responsive Design</h4>
+                            <p>Adaptation fluide et esthétique sur smartphones, tablettes et ordinateurs.</p>
+                        </div>
+
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <h4>Esprit de Résolution</h4>
+                            <p>Analyse logique et recherche constante de solutions efficaces et fiables.</p>
+                        </div>
+
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <i class="fa-solid fa-rocket"></i>
+                            </div>
+                            <h4>Évolution Continue</h4>
+                            <p>Veille technologique active pour rester à la pointe des nouveautés.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Compétences -->
+        <section id="competences" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Mon Savoir-Faire</span>
+                    <h2 class="section-title">Mes Compétences</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    
+                    <!-- Compétence HTML5 -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrap icon-html">
+                            <i class="fa-brands fa-html"></i>
+                        </div>
+                        <h3>HTML</h3>
+                        <p>Structure sémantique, SEO, accessibilité et organisation optimale des pages web.</p>
+                        <div class="skill-level">
+                            <span class="level-label">Niveau</span>
+                            <span class="level-value">Avancé</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Compétence CSS3 -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrap icon-css">
+                            <i class="fa-brands fa-css3-alt"></i>
+                        </div>
+                        <h3>CSS & Design</h3>
+                        <p>Flexbox, CSS Grid, animations fluides, glassmorphism et design responsive moderne.</p>
+                        <div class="skill-level">
+                            <span class="level-label">Niveau</span>
+                            <span class="level-value">Intermédiaire +</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Compétence JavaScript -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrap icon-js">
+                            <i class="fa-brands fa-js"></i>
+                        </div>
+                        <h3>JavaScript </h3>
+                        <p>Manipulation dynamique du DOM, gestion des événements, fetch API et logique applicative.</p>
+                        <div class="skill-level">
+                            <span class="level-label">Niveau</span>
+                            <span class="level-value">Intermédiaire</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Compétence Git / Outils -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrap icon-git">
+                            <i class="fa-brands fa-git-alt"></i>
+                        </div>
+                        <h3>Git & GitHub</h3>
+                        <p>Gestion de versions, suivi de modifications, branches et collaboration sur dépôts distants.</p>
+                        <div class="skill-level">
+                            <span class="level-label">Niveau</span>
+                            <span class="level-value">Pratique</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 70%;"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Projets -->
+        <section id="projets" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Réalisations Récentes</span>
+                    <h2 class="section-title">Mes Projets</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    
+                    <!-- Projet 1 -->
+                    <div class="project-card">
+                        <div class="project-thumb">
+                            <div class="project-preview-mockup mockup-1">
+                                <i class="fa-solid fa-globe mockup-icon"></i>
+                            </div>
+                            <span class="project-tag">Portfolio & Showcase</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Site Web Personnel</h3>
+                            <p class="project-desc">
+                                Conception intégrale d'un portfolio interactif et moderne mettant en avant mes compétences, mon identité et mes réalisations.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#accueil" class="project-btn btn-view">
+                                    <i class="fa-solid fa-eye"></i> Aperçu
+                                </a>
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-btn btn-code">
+                                    <i class="fa-brands fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projet 2 -->
+                    <div class="project-card">
+                        <div class="project-thumb">
+                            <div class="project-preview-mockup mockup-2">
+                                <i class="fa-solid fa-cubes mockup-icon"></i>
+                            </div>
+                            <span class="project-tag">Application Web</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Interface Interactive JavaScript</h3>
+                            <p class="project-desc">
+                                Développement d'une interface web dynamique avec animations fluides, composants réactifs et manipulation avancée du DOM.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS </span>
+                                <span class="tech-badge">Javascrpt</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#projets" class="project-btn btn-view">
+                                    <i class="fa-solid fa-eye"></i> Aperçu
+                                </a>
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-btn btn-code">
+                                    <i class="fa-brands fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projet 3 -->
+                    <div class="project-card">
+                        <div class="project-thumb">
+                            <div class="project-preview-mockup mockup-3">
+                                <i class="fa-solid fa-paper-plane mockup-icon"></i>
+                            </div>
+                            <span class="project-tag">Composant Interactif</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Module de Contact Dynamique</h3>
+                            <p class="project-desc">
+                                Réalisation d'un formulaire de contact complet avec validation instantanée des champs, contrôle regex des e-mails et message de succès.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS Modern</span>
+                                <span class="tech-badge">DOM API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#contact" class="project-btn btn-view">
+                                    <i class="fa-solid fa-eye"></i> Aperçu
+                                </a>
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-btn btn-code">
+                                    <i class="fa-brands fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Échangeons Ensemble</span>
+                    <h2 class="section-title">Contactez-moi</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    
+                    <!-- Colonne Coordonnées -->
+                    <div class="contact-info-card">
+                        <h3>Restons en contact</h3>
+                        <p class="contact-info-sub">
+                            Vous avez un projet en tête, une opportunité ou vous souhaitez simplement échanger ? N'hésitez pas à m'envoyer un message.
+                        </p>
+
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="info-details">
+                                    <span class="info-label">E-mail</span>
+                                    <a href="mailto:votre.email@exemple.com" class="info-value">votre.email@exemple.com</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="info-details">
+                                    <span class="info-label">Localisation</span>
+                                    <span class="info-value">Disponible à distance / En présentiel</span>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-briefcase"></i>
+                                </div>
+                                <div class="info-details">
+                                    <span class="info-label">Statut actuel</span>
+                                    <span class="info-value text-success">Ouvert aux projets & opportunités</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials-box">
+                            <span class="socials-title">Retrouvez-moi sur :</span>
+                            <div class="social-icons">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Colonne Formulaire -->
+                    <div class="contact-form-card">
+                        <form id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="nom">Nom complet <span class="required">*</span></label>
+                                <div class="input-wrap">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="nom" placeholder="Ex: Jean Dupont" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Adresse E-mail <span class="required">*</span></label>
+                                <div class="input-wrap">
+                                    <i class="fa-solid fa-at input-icon"></i>
+                                    <input type="email" id="email" placeholder="Ex: jean.dupont@email.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Votre Message <span class="required">*</span></label>
+                                <div class="input-wrap textarea-wrap">
+                                    <i class="fa-solid fa-message input-icon"></i>
+                                    <textarea id="message" placeholder="Décrivez votre projet ou votre demande..." required></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                                <span>Envoyer le message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+
+                        <div id="confirmation" class="confirmation-box" role="alert"></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page (Footer) -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#accueil" class="logo">
+                    <span class="logo-badge">AI</span>
+                    <span class="logo-text">AZIADAPOU<span class="dot">.</span></span>
+                </a>
+                <p>Développeur Web Junior & Passionné par le Numérique.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#accueil">Accueil</a>
+                <a href="#apropos">À propos</a>
+                <a href="#competences">Compétences</a>
+                <a href="#projets">Projets</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>  <span id="currentYear"></span> AZIADAPOU Ayité Iréné. Tous droits réservés.</p>
+                <a href="#accueil" class="back-to-top" title="Retour en haut" aria-label="Retour en haut">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
